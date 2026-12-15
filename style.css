@@ -14,7 +14,6 @@ body {
   text-align: center;
   /* fundo.jpg é opcional: sem ele, aparece o degradê */
   background:
-    url("fundo.jpg") center / cover fixed,
     radial-gradient(var(--rosa) 2px, transparent 3px) 0 0 / 56px 56px,
     linear-gradient(160deg, var(--roxo-escuro), var(--roxo)) fixed;
 }
@@ -136,4 +135,28 @@ figcaption { font-size: 1.8rem; padding-top: .5rem; min-height: 3.2rem; }
 
 @media (prefers-reduced-motion: reduce) {
   #abrir span { transition: none !important; }
+}
+
+/* Fundo só na tela do envelope */
+#capa {
+  background:
+    linear-gradient(#0006, #0003, #0006), /* escurece para o texto aparecer */
+    url("fundo.jpg") center / cover;
+  text-shadow: 0 2px 8px #000c;
+}
+
+/* Cores do envelope */
+#abrir { background: #8c3b43; box-shadow: 0 14px 30px #0009; }
+.bolso { background: #c95f66; }
+.aba   { background: #dc767a; }
+.selo  { background: #d99a3d; }
+.carta { text-shadow: none; }
+
+/* Telas largas: mostra a imagem inteira, sem cortar */
+@media (min-aspect-ratio: 1/1) {
+  #capa {
+    background:
+      linear-gradient(#0006, #0006),
+      url("fundo.jpg") center / contain no-repeat #1f2a2c;
+  }
 }
