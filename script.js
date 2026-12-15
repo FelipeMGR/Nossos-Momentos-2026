@@ -79,7 +79,7 @@ function comecar() {
 $("abrir").addEventListener("click", () => {
   if ($("abrir").classList.contains("aberto")) return;
   $("abrir").classList.add("aberto");
-  setTimeout(() => carregando.then(comecar), 1400); // espera o envelope abrir
+  setTimeout(() => carregando.then(comecar), 6400); // espera o envelope abrir
   musica.play()
     .then(() => ($("som").hidden = false))
     .catch(() => console.warn("Não foi possível tocar musica.mp3"));
