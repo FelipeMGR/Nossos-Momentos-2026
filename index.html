@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Um dia especial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="capa" class="tela">
+      <h1>Feliz aniversário, Lehh!</h1>
+      <button id="abrir" aria-label="Abrir o envelope">
+        <span class="carta">Para aquela que faze os meus dias mais felizes</span>
+        <span class="bolso"></span>
+        <span class="aba"></span>
+        <span class="selo">♥</span>
+      </button>
+      <p>Toque no envelope para abrir.</p>
+    </section>
+
+    <section id="album" class="tela" hidden>
+      <figure id="polaroid">
+        <img id="foto" alt="">
+        <figcaption id="legenda"></figcaption>
+      </figure>
+      <p id="contador" aria-live="polite"></p>
+      <nav>
+        <button id="anterior">Voltar</button>
+        <button id="proxima">Próxima</button>
+      </nav>
+    </section>
+
+    <section id="final" class="tela" hidden>
+      <h2>Que nós tenhamos muitos mais momentos e memórias juntos!</h2>
+      <p>Eu amo muito você, meu raio de sol</p>
+      <button id="rever">Ver de novo</button>
+    </section>
+  </main>
+
+  <button id="som" hidden>Pausar música</button>
+  <audio id="musica" src="musica.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
